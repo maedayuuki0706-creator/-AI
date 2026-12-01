@@ -25,7 +25,8 @@
       "at": "2026-12-01T20:11:43.085312+09:00",
       "attempt": 1,
       "id": "17fc6dace24845b59dd73c5726311914",
-      "status": "reserved"
+      "retry_at": "2026-12-01T20:12:45.798406+09:00",
+      "status": "blocked"
     }
   },
   "x_v2_receipts": {
@@ -230,10 +231,12 @@
       "attempt": 1,
       "claimed_at": "2026-12-01T20:11:43.085312+09:00",
       "content_sha256": "182ff6b996ae25affac80c02272b4e0207d5ce973780e40959d983b74eef0747",
+      "error_type": "DefiniteRejection",
       "key": "prediction:20261201:19:7",
       "owner": "17fc6dace24845b59dd73c5726311914",
       "parent_post_id": null,
       "phase": "prediction",
+      "request_started_at": "2026-12-01T20:11:44.620712+09:00",
       "row": {
         "day": "20261201",
         "deadline": "20:25",
@@ -276,7 +279,14 @@
         "source": "配当期待本線",
         "venue": "下関"
       },
-      "status": "sending"
+      "status": "failed",
+      "transport_evidence": {
+        "definitely_not_posted": true,
+        "error": "X HTTP 402",
+        "retryable": false,
+        "transport_http_status": 502
+      },
+      "updated_at": "2026-12-01T20:11:45.798406+09:00"
     }
   }
 }
