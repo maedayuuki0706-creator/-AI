@@ -4,7 +4,8 @@
       "at": "2026-12-03T08:49:42.079596+09:00",
       "attempt": 1,
       "id": "1fc222a43a4f4fb3831827c3df195b3f",
-      "status": "reserved"
+      "retry_at": "2026-12-03T08:50:44.909609+09:00",
+      "status": "blocked"
     }
   },
   "x_v2_receipts": {
@@ -12,10 +13,12 @@
       "attempt": 1,
       "claimed_at": "2026-12-03T08:49:42.079596+09:00",
       "content_sha256": "aff42e27657be3e4a944dcce83065c5fa0a1810699c571d763ad324fdfba717b",
+      "error_type": "DefiniteRejection",
       "key": "prediction:20261203:23:2",
       "owner": "1fc222a43a4f4fb3831827c3df195b3f",
       "parent_post_id": null,
       "phase": "prediction",
+      "request_started_at": "2026-12-03T08:49:43.352042+09:00",
       "row": {
         "day": "20261203",
         "deadline": "09:01",
@@ -58,7 +61,14 @@
         "source": "配当期待本線",
         "venue": "唐津"
       },
-      "status": "sending"
+      "status": "failed",
+      "transport_evidence": {
+        "definitely_not_posted": true,
+        "error": "X HTTP 402",
+        "retryable": false,
+        "transport_http_status": 502
+      },
+      "updated_at": "2026-12-03T08:49:44.909609+09:00"
     }
   }
 }
