@@ -1,0 +1,117 @@
+{
+  "day": "20261201",
+  "generated_at": "2026-12-02T13:14:54.251566+00:00",
+  "version": "mid-precision-review-v1",
+  "all_mid": {
+    "races": 17,
+    "hits": 10,
+    "hit_rate": 58.8,
+    "stake": 19400,
+    "return": 23080,
+    "roi": 119.0
+  },
+  "target_band": {
+    "races": 10,
+    "hits": 8,
+    "hit_rate": 80.0,
+    "stake": 11500,
+    "return": 21240,
+    "roi": 184.7,
+    "capture_rate_among_target_band_results": 80.0,
+    "prefix_right_third_miss": 0,
+    "same_three_order_miss": 2,
+    "head_match_miss": 0,
+    "two_boat_overlap_miss": 2,
+    "structural_close": 10,
+    "structural_close_rate": 100.0,
+    "close_misses": 2,
+    "close_miss_share": 100.0
+  },
+  "selected_mid": {
+    "races": 1,
+    "hits": 0,
+    "hit_rate": 0.0,
+    "stake": 700,
+    "return": 0,
+    "roi": 0.0
+  },
+  "score_thresholds": {
+    "75": {
+      "races": 4,
+      "hits": 2,
+      "hit_rate": 50.0,
+      "stake": 4300,
+      "return": 5210,
+      "roi": 121.2
+    },
+    "70": {
+      "races": 5,
+      "hits": 2,
+      "hit_rate": 40.0,
+      "stake": 5500,
+      "return": 5210,
+      "roi": 94.7
+    },
+    "65": {
+      "races": 6,
+      "hits": 3,
+      "hit_rate": 50.0,
+      "stake": 6300,
+      "return": 6990,
+      "roi": 111.0
+    },
+    "60": {
+      "races": 11,
+      "hits": 7,
+      "hit_rate": 63.6,
+      "stake": 12300,
+      "return": 14870,
+      "roi": 120.9
+    },
+    "55": {
+      "races": 14,
+      "hits": 9,
+      "hit_rate": 64.3,
+      "stake": 15900,
+      "return": 18980,
+      "roi": 119.4
+    },
+    "50": {
+      "races": 16,
+      "hits": 10,
+      "hit_rate": 62.5,
+      "stake": 18200,
+      "return": 23080,
+      "roi": 126.8
+    }
+  },
+  "near_misses": [
+    {
+      "venue": "多摩川",
+      "rno": 4,
+      "winner": "2-5-1",
+      "payout": 5940,
+      "score": 50,
+      "label": "same_three_order_miss",
+      "prefix_match": false,
+      "same_three_order_miss": true,
+      "max_boat_overlap": 3
+    },
+    {
+      "venue": "江戸川",
+      "rno": 8,
+      "winner": "3-2-6",
+      "payout": 1550,
+      "score": 58,
+      "label": "same_three_order_miss",
+      "prefix_match": false,
+      "same_three_order_miss": true,
+      "max_boat_overlap": 3
+    }
+  ],
+  "interpretation_guardrails": [
+    "Score-threshold results are observational and not causal.",
+    "Small samples must not be used to move live thresholds immediately.",
+    "Structural-close is an upper-bound diagnostic, not a guaranteed rescue with one or two swaps."
+  ]
+}
