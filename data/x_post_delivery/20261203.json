@@ -4,7 +4,8 @@
       "at": "2026-12-03T10:45:14.870642+09:00",
       "attempt": 1,
       "id": "4d6ff3f4dc88416a9b9d36a2045a6918",
-      "status": "reserved"
+      "retry_at": "2026-12-03T10:46:18.893923+09:00",
+      "status": "blocked"
     },
     "20261203:23:2": {
       "at": "2026-12-03T08:49:42.079596+09:00",
@@ -19,10 +20,12 @@
       "attempt": 1,
       "claimed_at": "2026-12-03T10:45:14.870642+09:00",
       "content_sha256": "d45e63385e6edda0c2b2a7a33208188d94079bec236dd3fe580192fea53dbe22",
+      "error_type": "DefiniteRejection",
       "key": "prediction:20261203:11:2",
       "owner": "4d6ff3f4dc88416a9b9d36a2045a6918",
       "parent_post_id": null,
       "phase": "prediction",
+      "request_started_at": "2026-12-03T10:45:17.020343+09:00",
       "row": {
         "day": "20261203",
         "deadline": "10:59",
@@ -65,7 +68,14 @@
         "source": "配当期待本線",
         "venue": "びわこ"
       },
-      "status": "sending"
+      "status": "failed",
+      "transport_evidence": {
+        "definitely_not_posted": true,
+        "error": "X HTTP 402",
+        "retryable": false,
+        "transport_http_status": 502
+      },
+      "updated_at": "2026-12-03T10:45:18.893923+09:00"
     },
     "prediction:20261203:23:2": {
       "attempt": 1,
