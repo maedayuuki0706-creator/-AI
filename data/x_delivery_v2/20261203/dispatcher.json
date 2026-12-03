@@ -1,16 +1,27 @@
 {
   "audit": {
-    "eligible": 0,
-    "inside_cutoff": 21,
-    "prediction_files": 21,
+    "eligible": 1,
+    "inside_cutoff": 23,
+    "prediction_files": 24,
     "remaining_daily_slots": 30
   },
-  "checked_at": "2026-12-03T10:54:59.243463+09:00",
-  "counts": {},
+  "checked_at": "2026-12-03T11:00:18.723919+09:00",
+  "counts": {
+    "failed": 1
+  },
   "day": "20261203",
   "errors": [],
-  "events": [],
+  "events": [
+    {
+      "key": "prediction:20261203:02:2",
+      "status": "failed"
+    }
+  ],
   "held": [
+    {
+      "key": "prediction:20261203:02:2",
+      "status": "blocked"
+    },
     {
       "key": "prediction:20261203:11:2",
       "status": "blocked"
@@ -53,10 +64,10 @@
   "quarantined": [],
   "status": "degraded",
   "trigger_event": "workflow_dispatch",
-  "workflow_run_id": "47015309836",
+  "workflow_run_id": "47015993015",
   "x_monitor": {
     "duplicate_guard_verified": 0,
-    "held_transmissions": 9,
+    "held_transmissions": 10,
     "previous_day": {
       "alerts": [],
       "confirmed_post_total": 0,
