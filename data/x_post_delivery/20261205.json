@@ -60,7 +60,8 @@
       "at": "2026-12-05T12:34:28.813229+09:00",
       "attempt": 1,
       "id": "beec0c975ac948d080cd067ad16a4f7c",
-      "status": "reserved"
+      "retry_at": "2026-12-05T12:35:31.365225+09:00",
+      "status": "blocked"
     },
     "20261205:23:7": {
       "at": "2026-12-05T11:09:10.274296+09:00",
@@ -612,10 +613,12 @@
       "attempt": 1,
       "claimed_at": "2026-12-05T12:34:28.813229+09:00",
       "content_sha256": "5de95307ae58b79e51295b332ad3d8c6bf3ec93ad7f29382b19ca0d6e59b65e1",
+      "error_type": "DefiniteRejection",
       "key": "prediction:20261205:22:5",
       "owner": "beec0c975ac948d080cd067ad16a4f7c",
       "parent_post_id": null,
       "phase": "prediction",
+      "request_started_at": "2026-12-05T12:34:30.226832+09:00",
       "row": {
         "day": "20261205",
         "deadline": "12:49",
@@ -665,7 +668,14 @@
         "source": "AI重なり本線",
         "venue": "福岡"
       },
-      "status": "sending"
+      "status": "failed",
+      "transport_evidence": {
+        "definitely_not_posted": true,
+        "error": "X HTTP 402",
+        "retryable": false,
+        "transport_http_status": 502
+      },
+      "updated_at": "2026-12-05T12:34:31.365225+09:00"
     },
     "prediction:20261205:23:7": {
       "attempt": 1,
