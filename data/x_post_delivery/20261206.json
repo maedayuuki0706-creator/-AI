@@ -4,7 +4,8 @@
       "at": "2026-12-06T10:10:10.397130+09:00",
       "attempt": 1,
       "id": "f1c89c56d55e452ca62e193e9c70a166",
-      "status": "reserved"
+      "retry_at": "2026-12-06T10:11:13.843441+09:00",
+      "status": "blocked"
     }
   },
   "x_v2_receipts": {
@@ -12,10 +13,12 @@
       "attempt": 1,
       "claimed_at": "2026-12-06T10:10:10.397130+09:00",
       "content_sha256": "396f774ccfa236d7ed19e4d943c32103cb8c6bb9ade78bad94db903a4737c89b",
+      "error_type": "DefiniteRejection",
       "key": "prediction:20261206:14:5",
       "owner": "f1c89c56d55e452ca62e193e9c70a166",
       "parent_post_id": null,
       "phase": "prediction",
+      "request_started_at": "2026-12-06T10:10:12.306058+09:00",
       "row": {
         "day": "20261206",
         "deadline": "10:24",
@@ -65,7 +68,14 @@
         "source": "AI重なり本線",
         "venue": "鳴門"
       },
-      "status": "sending"
+      "status": "failed",
+      "transport_evidence": {
+        "definitely_not_posted": true,
+        "error": "X HTTP 402",
+        "retryable": false,
+        "transport_http_status": 502
+      },
+      "updated_at": "2026-12-06T10:10:13.843441+09:00"
     }
   }
 }
