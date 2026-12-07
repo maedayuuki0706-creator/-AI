@@ -32,7 +32,8 @@
       "at": "2026-12-07T13:09:30.251185+09:00",
       "attempt": 1,
       "id": "d57903e5f16442eb8ea0b3a1663c985c",
-      "status": "reserved"
+      "retry_at": "2026-12-07T13:10:32.915391+09:00",
+      "status": "blocked"
     },
     "20261207:14:10": {
       "at": "2026-12-07T12:47:10.240631+09:00",
@@ -319,10 +320,12 @@
       "attempt": 1,
       "claimed_at": "2026-12-07T13:09:30.251185+09:00",
       "content_sha256": "6b87a5e1736f0a0c151518c62e3a8a53132bbe0b8178890eb59df7a1f5086a8a",
+      "error_type": "DefiniteRejection",
       "key": "prediction:20261207:11:7",
       "owner": "d57903e5f16442eb8ea0b3a1663c985c",
       "parent_post_id": null,
       "phase": "prediction",
+      "request_started_at": "2026-12-07T13:09:31.757528+09:00",
       "row": {
         "day": "20261207",
         "deadline": "13:25",
@@ -372,7 +375,14 @@
         "source": "AI重なり本線",
         "venue": "びわこ"
       },
-      "status": "sending"
+      "status": "failed",
+      "transport_evidence": {
+        "definitely_not_posted": true,
+        "error": "X HTTP 402",
+        "retryable": false,
+        "transport_http_status": 502
+      },
+      "updated_at": "2026-12-07T13:09:32.915391+09:00"
     },
     "prediction:20261207:14:10": {
       "attempt": 1,
