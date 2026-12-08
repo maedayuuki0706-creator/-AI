@@ -1,13 +1,13 @@
 {
   "baseline": {
-    "days": 67,
+    "days": 68,
     "hit_rate": 43.8,
-    "hits": 2981,
-    "profit_yen": -2112730,
-    "return_yen": 5825270,
-    "roi": 73.4,
-    "samples": 6809,
-    "stake_yen": 7938000
+    "hits": 2985,
+    "profit_yen": -2118950,
+    "return_yen": 5828650,
+    "roi": 73.3,
+    "samples": 6817,
+    "stake_yen": 7947600
   },
   "days": [
     "20260913",
@@ -76,7 +76,8 @@
     "20261127",
     "20261201",
     "20261202",
-    "20261203"
+    "20261203",
+    "20261208"
   ],
   "definition": "settled pre-close predictions; flat 100 yen per displayed pick",
   "guardrails": {
@@ -89,14 +90,14 @@
   },
   "note": "No rule is guaranteed. Only out-of-time validated rules are eligible for future production review.",
   "train_baseline": {
-    "days": 46,
-    "hit_rate": 43.6,
-    "hits": 2198,
-    "profit_yen": -1604410,
-    "return_yen": 4304390,
-    "roi": 72.8,
-    "samples": 5037,
-    "stake_yen": 5908800
+    "days": 47,
+    "hit_rate": 43.8,
+    "hits": 2251,
+    "profit_yen": -1592320,
+    "return_yen": 4439280,
+    "roi": 73.6,
+    "samples": 5145,
+    "stake_yen": 6031600
   },
   "validated_avoid_rules": [
     {
@@ -133,24 +134,51 @@
       },
       "status": "avoid",
       "train": {
-        "days": 21,
-        "hit_rate": 34.9,
+        "days": 22,
+        "hit_rate": 34.4,
         "hits": 22,
-        "profit_yen": -34640,
+        "profit_yen": -36040,
         "return_yen": 45360,
-        "roi": 56.7,
-        "samples": 63,
-        "stake_yen": 80000
+        "roi": 55.7,
+        "samples": 64,
+        "stake_yen": 81400
       },
       "validation": {
-        "days": 10,
-        "hit_rate": 15.4,
+        "days": 9,
+        "hit_rate": 16.0,
         "hits": 4,
-        "profit_yen": -24960,
+        "profit_yen": -23560,
         "return_yen": 7240,
-        "roi": 22.5,
-        "samples": 26,
-        "stake_yen": 32200
+        "roi": 23.5,
+        "samples": 25,
+        "stake_yen": 30800
+      }
+    },
+    {
+      "conditions": {
+        "slit_shape": "flat_or_inner",
+        "tide_phase": "falling"
+      },
+      "status": "avoid",
+      "train": {
+        "days": 33,
+        "hit_rate": 42.7,
+        "hits": 38,
+        "profit_yen": -43630,
+        "return_yen": 57370,
+        "roi": 56.8,
+        "samples": 89,
+        "stake_yen": 101000
+      },
+      "validation": {
+        "days": 8,
+        "hit_rate": 29.2,
+        "hits": 7,
+        "profit_yen": -19990,
+        "return_yen": 7410,
+        "roi": 27.0,
+        "samples": 24,
+        "stake_yen": 27400
       }
     },
     {
@@ -178,60 +206,6 @@
         "roi": 29.2,
         "samples": 39,
         "stake_yen": 46200
-      }
-    },
-    {
-      "conditions": {
-        "slit_shape": "outer_attack_4",
-        "tide_phase": "rising"
-      },
-      "status": "avoid",
-      "train": {
-        "days": 28,
-        "hit_rate": 41.8,
-        "hits": 23,
-        "profit_yen": -26760,
-        "return_yen": 35040,
-        "roi": 56.7,
-        "samples": 55,
-        "stake_yen": 61800
-      },
-      "validation": {
-        "days": 11,
-        "hit_rate": 25.0,
-        "hits": 6,
-        "profit_yen": -18160,
-        "return_yen": 8640,
-        "roi": 32.2,
-        "samples": 24,
-        "stake_yen": 26800
-      }
-    },
-    {
-      "conditions": {
-        "grade": "B",
-        "venue": "丸亀"
-      },
-      "status": "avoid",
-      "train": {
-        "days": 19,
-        "hit_rate": 42.5,
-        "hits": 31,
-        "profit_yen": -30520,
-        "return_yen": 55680,
-        "roi": 64.6,
-        "samples": 73,
-        "stake_yen": 86200
-      },
-      "validation": {
-        "days": 5,
-        "hit_rate": 29.2,
-        "hits": 7,
-        "profit_yen": -16680,
-        "return_yen": 10120,
-        "roi": 37.8,
-        "samples": 24,
-        "stake_yen": 26800
       }
     },
     {
@@ -290,29 +264,55 @@
     },
     {
       "conditions": {
-        "head_gap": "<5pt",
-        "outer_fast": "no"
+        "venue": "児島"
       },
       "status": "avoid",
       "train": {
         "days": 27,
-        "hit_rate": 38.7,
-        "hits": 24,
-        "profit_yen": -37430,
-        "return_yen": 50770,
-        "roi": 57.6,
-        "samples": 62,
-        "stake_yen": 88200
+        "hit_rate": 36.3,
+        "hits": 82,
+        "profit_yen": -78490,
+        "return_yen": 181910,
+        "roi": 69.9,
+        "samples": 226,
+        "stake_yen": 260400
       },
       "validation": {
-        "days": 13,
-        "hit_rate": 25.0,
-        "hits": 6,
-        "profit_yen": -20670,
-        "return_yen": 13130,
-        "roi": 38.8,
-        "samples": 24,
-        "stake_yen": 33800
+        "days": 4,
+        "hit_rate": 31.6,
+        "hits": 12,
+        "profit_yen": -25590,
+        "return_yen": 16610,
+        "roi": 39.4,
+        "samples": 38,
+        "stake_yen": 42200
+      }
+    },
+    {
+      "conditions": {
+        "grade": "B",
+        "venue": "鳴門"
+      },
+      "status": "avoid",
+      "train": {
+        "days": 26,
+        "hit_rate": 37.6,
+        "hits": 32,
+        "profit_yen": -48980,
+        "return_yen": 53020,
+        "roi": 52.0,
+        "samples": 85,
+        "stake_yen": 102000
+      },
+      "validation": {
+        "days": 8,
+        "hit_rate": 30.0,
+        "hits": 9,
+        "profit_yen": -20380,
+        "return_yen": 13620,
+        "roi": 40.1,
+        "samples": 30,
+        "stake_yen": 34000
       }
     },
     {
@@ -344,60 +344,6 @@
     },
     {
       "conditions": {
-        "slit_shape": "flat_or_inner",
-        "tide_phase": "falling"
-      },
-      "status": "avoid",
-      "train": {
-        "days": 32,
-        "hit_rate": 42.5,
-        "hits": 34,
-        "profit_yen": -41520,
-        "return_yen": 49680,
-        "roi": 54.5,
-        "samples": 80,
-        "stake_yen": 91200
-      },
-      "validation": {
-        "days": 9,
-        "hit_rate": 33.3,
-        "hits": 11,
-        "profit_yen": -22100,
-        "return_yen": 15100,
-        "roi": 40.6,
-        "samples": 33,
-        "stake_yen": 37200
-      }
-    },
-    {
-      "conditions": {
-        "grade": "B",
-        "venue": "鳴門"
-      },
-      "status": "avoid",
-      "train": {
-        "days": 25,
-        "hit_rate": 36.6,
-        "hits": 30,
-        "profit_yen": -47100,
-        "return_yen": 51100,
-        "roi": 52.0,
-        "samples": 82,
-        "stake_yen": 98200
-      },
-      "validation": {
-        "days": 9,
-        "hit_rate": 33.3,
-        "hits": 11,
-        "profit_yen": -22260,
-        "return_yen": 15540,
-        "roi": 41.1,
-        "samples": 33,
-        "stake_yen": 37800
-      }
-    },
-    {
-      "conditions": {
         "venue": "三国",
         "wave": "0-2cm"
       },
@@ -425,28 +371,29 @@
     },
     {
       "conditions": {
-        "attack_style_prior": "dominant_makurizashi"
+        "head_gap": "5-9pt",
+        "score": "60-74"
       },
       "status": "avoid",
       "train": {
-        "days": 26,
-        "hit_rate": 42.1,
-        "hits": 32,
-        "profit_yen": -35390,
-        "return_yen": 49010,
-        "roi": 58.1,
-        "samples": 76,
-        "stake_yen": 84400
+        "days": 44,
+        "hit_rate": 36.5,
+        "hits": 118,
+        "profit_yen": -171360,
+        "return_yen": 280840,
+        "roi": 62.1,
+        "samples": 323,
+        "stake_yen": 452200
       },
       "validation": {
-        "days": 12,
-        "hit_rate": 28.1,
-        "hits": 9,
-        "profit_yen": -21700,
-        "return_yen": 16100,
-        "roi": 42.6,
-        "samples": 32,
-        "stake_yen": 37800
+        "days": 18,
+        "hit_rate": 36.0,
+        "hits": 27,
+        "profit_yen": -60090,
+        "return_yen": 44910,
+        "roi": 42.8,
+        "samples": 75,
+        "stake_yen": 105000
       }
     },
     {
@@ -478,56 +425,83 @@
     },
     {
       "conditions": {
-        "venue": "桐生",
-        "wave": "0-2cm"
+        "venue": "鳴門",
+        "wave": "3-6cm"
       },
       "status": "avoid",
       "train": {
-        "days": 20,
-        "hit_rate": 42.6,
-        "hits": 66,
-        "profit_yen": -58010,
-        "return_yen": 120390,
-        "roi": 67.5,
-        "samples": 155,
-        "stake_yen": 178400
+        "days": 16,
+        "hit_rate": 30.8,
+        "hits": 16,
+        "profit_yen": -33900,
+        "return_yen": 32300,
+        "roi": 48.8,
+        "samples": 52,
+        "stake_yen": 66200
       },
       "validation": {
-        "days": 5,
-        "hit_rate": 27.3,
-        "hits": 9,
-        "profit_yen": -19990,
-        "return_yen": 15410,
-        "roi": 43.5,
-        "samples": 33,
-        "stake_yen": 35400
+        "days": 8,
+        "hit_rate": 30.8,
+        "hits": 12,
+        "profit_yen": -26780,
+        "return_yen": 20820,
+        "roi": 43.7,
+        "samples": 39,
+        "stake_yen": 47600
       }
     },
     {
       "conditions": {
-        "head_gap": "5-9pt",
-        "score": "60-74"
+        "venue": "児島",
+        "wave": "3-6cm"
       },
       "status": "avoid",
       "train": {
-        "days": 43,
-        "hit_rate": 36.7,
-        "hits": 116,
-        "profit_yen": -166990,
-        "return_yen": 275410,
-        "roi": 62.3,
-        "samples": 316,
-        "stake_yen": 442400
+        "days": 22,
+        "hit_rate": 36.9,
+        "hits": 55,
+        "profit_yen": -45150,
+        "return_yen": 122650,
+        "roi": 73.1,
+        "samples": 149,
+        "stake_yen": 167800
       },
       "validation": {
-        "days": 18,
-        "hit_rate": 35.8,
-        "hits": 29,
-        "profit_yen": -63060,
-        "return_yen": 50340,
-        "roi": 44.4,
-        "samples": 81,
-        "stake_yen": 113400
+        "days": 4,
+        "hit_rate": 39.3,
+        "hits": 11,
+        "profit_yen": -17580,
+        "return_yen": 13620,
+        "roi": 43.7,
+        "samples": 28,
+        "stake_yen": 31200
+      }
+    },
+    {
+      "conditions": {
+        "tide_phase": "rising",
+        "venue": "鳴門"
+      },
+      "status": "avoid",
+      "train": {
+        "days": 16,
+        "hit_rate": 37.1,
+        "hits": 26,
+        "profit_yen": -40780,
+        "return_yen": 45420,
+        "roi": 52.7,
+        "samples": 70,
+        "stake_yen": 86200
+      },
+      "validation": {
+        "days": 10,
+        "hit_rate": 34.0,
+        "hits": 16,
+        "profit_yen": -31970,
+        "return_yen": 25030,
+        "roi": 43.9,
+        "samples": 47,
+        "stake_yen": 57000
       }
     },
     {
@@ -537,24 +511,24 @@
       },
       "status": "avoid",
       "train": {
-        "days": 17,
-        "hit_rate": 37.3,
-        "hits": 25,
-        "profit_yen": -18510,
-        "return_yen": 54690,
-        "roi": 74.7,
-        "samples": 67,
-        "stake_yen": 73200
+        "days": 18,
+        "hit_rate": 38.4,
+        "hits": 28,
+        "profit_yen": -21930,
+        "return_yen": 57670,
+        "roi": 72.4,
+        "samples": 73,
+        "stake_yen": 79600
       },
       "validation": {
-        "days": 5,
-        "hit_rate": 32.4,
-        "hits": 11,
-        "profit_yen": -20520,
-        "return_yen": 16680,
-        "roi": 44.8,
-        "samples": 34,
-        "stake_yen": 37200
+        "days": 4,
+        "hit_rate": 28.6,
+        "hits": 8,
+        "profit_yen": -17100,
+        "return_yen": 13700,
+        "roi": 44.5,
+        "samples": 28,
+        "stake_yen": 30800
       }
     },
     {
@@ -586,56 +560,81 @@
     },
     {
       "conditions": {
-        "grade": "A",
-        "venue": "桐生"
+        "attack_style_prior": "dominant_makurizashi"
       },
       "status": "avoid",
       "train": {
-        "days": 20,
-        "hit_rate": 54.9,
-        "hits": 28,
-        "profit_yen": -19500,
-        "return_yen": 27900,
-        "roi": 58.9,
-        "samples": 51,
-        "stake_yen": 47400
+        "days": 27,
+        "hit_rate": 41.8,
+        "hits": 33,
+        "profit_yen": -38390,
+        "return_yen": 49810,
+        "roi": 56.5,
+        "samples": 79,
+        "stake_yen": 88200
       },
       "validation": {
-        "days": 7,
-        "hit_rate": 33.3,
+        "days": 11,
+        "hit_rate": 27.6,
         "hits": 8,
-        "profit_yen": -11820,
-        "return_yen": 9780,
-        "roi": 45.3,
-        "samples": 24,
-        "stake_yen": 21600
+        "profit_yen": -18700,
+        "return_yen": 15300,
+        "roi": 45.0,
+        "samples": 29,
+        "stake_yen": 34000
       }
     },
     {
       "conditions": {
-        "tide_phase": "rising",
-        "venue": "鳴門"
+        "grade": "C",
+        "venue": "平和島"
       },
       "status": "avoid",
       "train": {
-        "days": 15,
-        "hit_rate": 36.8,
-        "hits": 25,
-        "profit_yen": -39560,
-        "return_yen": 44040,
-        "roi": 52.7,
-        "samples": 68,
-        "stake_yen": 83600
+        "days": 23,
+        "hit_rate": 24.8,
+        "hits": 31,
+        "profit_yen": -89380,
+        "return_yen": 87220,
+        "roi": 49.4,
+        "samples": 125,
+        "stake_yen": 176600
       },
       "validation": {
-        "days": 10,
-        "hit_rate": 35.4,
-        "hits": 17,
-        "profit_yen": -31790,
-        "return_yen": 26410,
-        "roi": 45.4,
-        "samples": 48,
-        "stake_yen": 58200
+        "days": 9,
+        "hit_rate": 23.5,
+        "hits": 12,
+        "profit_yen": -38900,
+        "return_yen": 33700,
+        "roi": 46.4,
+        "samples": 51,
+        "stake_yen": 72600
+      }
+    },
+    {
+      "conditions": {
+        "venue": "福岡"
+      },
+      "status": "avoid",
+      "train": {
+        "days": 28,
+        "hit_rate": 44.7,
+        "hits": 109,
+        "profit_yen": -101800,
+        "return_yen": 199000,
+        "roi": 66.2,
+        "samples": 244,
+        "stake_yen": 300800
+      },
+      "validation": {
+        "days": 11,
+        "hit_rate": 39.3,
+        "hits": 33,
+        "profit_yen": -52780,
+        "return_yen": 46420,
+        "roi": 46.8,
+        "samples": 84,
+        "stake_yen": 99200
       }
     }
   ],
@@ -697,13 +696,13 @@
   ],
   "validation_baseline": {
     "days": 21,
-    "hit_rate": 44.2,
-    "hits": 783,
-    "profit_yen": -508320,
-    "return_yen": 1520880,
-    "roi": 74.9,
-    "samples": 1772,
-    "stake_yen": 2029200
+    "hit_rate": 43.9,
+    "hits": 734,
+    "profit_yen": -526630,
+    "return_yen": 1389370,
+    "roi": 72.5,
+    "samples": 1672,
+    "stake_yen": 1916000
   },
   "version": "strategy-rule-miner-v3-tide-tactical"
 }
