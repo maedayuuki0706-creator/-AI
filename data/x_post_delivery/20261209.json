@@ -11,7 +11,8 @@
       "at": "2026-12-09T12:56:47.019595+09:00",
       "attempt": 1,
       "id": "1909baba88454e55992f19f490adf8b8",
-      "status": "reserved"
+      "retry_at": "2026-12-09T12:57:50.316906+09:00",
+      "status": "blocked"
     },
     "20261209:10:6": {
       "at": "2026-12-09T10:51:30.740431+09:00",
@@ -115,10 +116,12 @@
       "attempt": 1,
       "claimed_at": "2026-12-09T12:56:47.019595+09:00",
       "content_sha256": "621047ad97bd05cc4f7913e680cb0a07c8fccb0b0b7f89e9788036f44b467f85",
+      "error_type": "DefiniteRejection",
       "key": "prediction:20261209:10:10",
       "owner": "1909baba88454e55992f19f490adf8b8",
       "parent_post_id": null,
       "phase": "prediction",
+      "request_started_at": "2026-12-09T12:56:49.119604+09:00",
       "row": {
         "day": "20261209",
         "deadline": "13:12",
@@ -168,7 +171,14 @@
         "source": "配当期待本線",
         "venue": "三国"
       },
-      "status": "sending"
+      "status": "failed",
+      "transport_evidence": {
+        "definitely_not_posted": true,
+        "error": "X HTTP 402",
+        "retryable": false,
+        "transport_http_status": 502
+      },
+      "updated_at": "2026-12-09T12:56:50.316906+09:00"
     },
     "prediction:20261209:10:6": {
       "attempt": 1,
